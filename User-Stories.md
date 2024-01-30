@@ -1,3 +1,12 @@
+
+## Landing Page 
+As a User/Artist i want to able to search through the site for new artists and music to listen to 
+
+Acceptance Criteria:
+
+- [ ]  Landing Page includes Albums Released by Artists
+- [ ]  Clicking on an Album takes us to the artists page's album 
+
 ## Add Album
 
 As an Artist, I want to be able to post an album so that Users on the site can view it.
