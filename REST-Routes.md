@@ -14,21 +14,21 @@
 
 ### Likes
 
-- GET /api/current/likes
-- GET /api/posts/{id}/likes
-- POST /api/posts/{id}/likes
-- DELETE /api/posts/{id}/likes
+- GET /api/current/likes - Gets Users likes
+- GET /api/posts/{id}/likes - Gets the likes for a post
+- POST /api/posts/{id}/likes - Likes a post
+- DELETE /api/posts/{id}/likes -Deletes a like from a post
 
 ### Comments
 
-- GET /api/current/comments
-- GET /api/posts/{id}/comments
-- POST /api/posts/{id}/comments
-- DELETE /api/posts/{id}/likes
+- GET /api/current/comments - Gets Users Comments
+- GET /api/posts/{id}/comments - Gets posts Comments
+- POST /api/posts/{id}/comments - Posts a Comment on a Post
+- DELETE /api/posts/{id}/likes - Deletes a comment on a Post
 
 ### Posts
 
-- GET /api/{artistname}/posts
-- POST /api/{artistname}/posts
-- PUT /api/{artistname}/posts
-- DELETE /api/{artistname}/posts
+- GET /api/{artistname}/posts - Gets all the posts for an Artists community
+- POST /api/{artistname}/posts - Post a Post on the community
+- PUT /api/{artistname}/posts - Update a Post
+- DELETE /api/{artistname}/posts - Delete a Post
