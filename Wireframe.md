@@ -1,0 +1,8 @@
+![Landing Page](https://github.com/SejuSpeaks/Bedrock/assets/80376392/84d9c248-57a7-45ef-a6ca-1cea6116e92c)
+![Sign_up Module](https://github.com/SejuSpeaks/Bedrock/assets/80376392/efab4e98-4523-425c-967c-21d5b8c8d750)
+![Signup_form](https://github.com/SejuSpeaks/Bedrock/assets/80376392/d71fa425-8500-4b5b-91ae-8b300e77b769)
+![Signup_form-1](https://github.com/SejuSpeaks/Bedrock/assets/80376392/006a80b1-2978-4d2e-87d7-505d262486d6)
+![User Profile](https://github.com/SejuSpeaks/Bedrock/assets/80376392/c8754b11-d076-4c66-9c5f-a7dc915e8003)
+![Artist Profile Music-1](https://github.com/SejuSpeaks/Bedrock/assets/80376392/1c0dde98-92a1-47ad-8fee-ac2b1be21c51)
+![Artist Profile Music](https://github.com/SejuSpeaks/Bedrock/assets/80376392/075c682c-ab1a-4e14-a8a5-28eeb4c29981)
+![Artist Profile Music-2](https://github.com/SejuSpeaks/Bedrock/assets/80376392/babb52cf-e8a7-4d3d-a6f0-3926eb8095b7)
