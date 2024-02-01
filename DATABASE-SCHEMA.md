@@ -1,2 +1,2 @@
 
-![Bandcamp DB (5)](https://github.com/SejuSpeaks/Bedrock/assets/80376392/988fb687-63f0-498d-97f2-4da6c6180588)
+![Bandcamp DB (6)](https://github.com/SejuSpeaks/Bedrock/assets/80376392/992ceb5c-0096-4011-a668-e18e633893b4)
