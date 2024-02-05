@@ -5,6 +5,7 @@
 - **GET /api/albums** - Retrieves all albums
 - **POST /api/albums** - Creates an album for an artist
 - **GET /api/albums/{id}** - Retreive an album by its id
+- **GET /api/albums/{id}/images** - Retreieve images for an album
 - **GET /api/albums/{tag}** - Retrieve albums by tag
 - **PUT /api/albums/{id}** - Update an album
 - **DELETE /api/albums/{id}** - Delete a specific resource by id
@@ -29,7 +30,8 @@
 
 ### Posts
 
-- GET /api/{artistname}/posts - Gets all the posts for an Artists community
+- GET /api/{artist}/posts - Gets all the posts for an Artists community
+- GET /api/{artist}/posts/{id}/images - Gets all images for a post
 - POST /api/{artistname}/posts - Post a Post on the community
-- PUT /api/{artistname}/posts - Update a Post
-- DELETE /api/{artistname}/posts - Delete a Post
+- PUT /api/{artistname}/posts/{id} - Update a Post
+- DELETE /api/{artistname}/posts/{id} - Delete a Post
