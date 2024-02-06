@@ -30,8 +30,8 @@
 
 ### Posts
 
-- GET /api/{artist}/posts - Gets all the posts for an Artists community
-- GET /api/{artist}/posts/{id}/images - Gets all images for a post
-- POST /api/{artistname}/posts - Post a Post on the community
-- PUT /api/{artistname}/posts/{id} - Update a Post
-- DELETE /api/{artistname}/posts/{id} - Delete a Post
+- GET /api/posts/{community_id} - Gets all the posts for an Artists community
+- GET /api/posts/{community_id}/{post_id}/images - Gets all images for a post
+- POST /api/posts/{community_id} - Post a Post on the community
+- PUT /api/posts/{community_id}/{post_id} - Update a Post
+- DELETE /api/posts/{commuinty_id}/{post_id} - Delete a Post
