@@ -5,6 +5,7 @@
 - **GET /api/albums** - Retrieves all albums
 - **POST /api/albums** - Creates an album for an artist
 - **GET /api/albums/{id}** - Retreive an album by its id
+- **POST /api/albums/{id}** -Add song to an album
 - **POST /api/albums/{id}/images** - Post image for an album
 - **GET /api/albums/{tag}** - Retrieve albums by tag
 - **PUT /api/albums/{id}** - Update an album
