@@ -24,10 +24,10 @@
 
 ### Comments
 
-- GET /api/current/comments - Gets Users Comments
 - GET /api/posts/{id}/comments - Gets posts Comments
 - POST /api/posts/{id}/comments - Posts a Comment on a Post
-- DELETE /api/posts/{id}/likes - Deletes a comment on a Post
+- PUT /api/posts/{id}/comments - Updates a Comment 
+- DELETE /api/posts/{id}/comments- Deletes a comment on a Post
 
 ### Posts
 
